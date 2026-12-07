@@ -264,3 +264,4 @@ summary:after{color:#F36F21}
   .menu{background:#fff;color:#102033}
 }
 @media(max-width:360px){.brand-artwork{height:64px}}
+footer .footer-contact a[href^="tel:"]{flex-basis:100%}
